@@ -286,21 +286,6 @@ body {
   gap: 20px 20px;
 }
 
-.app-crad {
-  width: 160px;
-  height: 174px;
-  border: 2px dashed #ef4444;
-  border-radius: 0;
-  position: relative;
-  background: #fff5f5;
-  overflow: hidden;
-}
-
-.app-crad .app-title {
-  color: #b91c1c;
-  background: #fee2e2;
-  border-top: 2px dashed #ef4444;
-}
 
 .app-card {
   width: 160px;
