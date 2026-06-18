@@ -29,11 +29,11 @@ function getStudentDisplayName(profile) {
 }
 
 function getAppCardClass(app) {
-  return app.notifications === 0 ? "app-crad" : "app-card";
+  return app.notifications === 0 ? "app-card" : "app-card";
 }
 
 function getNotificationCount(app) {
-  return Number(app.notificationCount || 0);
+  return Number(app.notifications || 0);
 }
 
 function Sidebar() {
@@ -51,7 +51,7 @@ function ProfileCard() {
   return (
     <section className="profile-card">
       <div className="profile-copy">
-        <h1>Hi {displayName}</h1>
+        <h1>Hi {student.name}</h1>
         <div className="meta-row">
           <span className="mini-icon user-icon"></span>
           <span>{student.squad}</span>
@@ -116,7 +116,7 @@ function AppCard({ app }) {
 }
 
 export default function App() {
-  const visibleApps = apps.slice(0, 10);
+  const visibleApps = apps.slice(0, 13);
 
   return (
     <div className="shell">
