@@ -53,7 +53,7 @@ body {
 .content {
   margin-left: 58px;
   display: grid;
-  grid-template-columns: 1180px 1fr;
+  grid-template-columns: auto 520px;
   min-height: 100vh;
   width: calc(100vw - 58px);
 }
