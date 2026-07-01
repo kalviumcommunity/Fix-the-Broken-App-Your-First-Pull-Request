@@ -25,15 +25,15 @@ const apps = [
 ];
 
 function getStudentDisplayName(profile) {
-  return profile.fullName?.trim() || "Student";
+  return profile.name?.trim() || "Student";
 }
 
 function getAppCardClass(app) {
-  return app.notifications === 0 ? "app-crad" : "app-card";
+  return app.notifications === 0 ? "app-card" : "app-card";
 }
 
 function getNotificationCount(app) {
-  return Number(app.notificationCount || 0);
+  return Number(app.notifications || 0);
 }
 
 function Sidebar() {
@@ -70,7 +70,7 @@ function ProfileCard() {
       </div>
       <div className="university-card">
         <div className="seal"></div>
-        <div className="uni-text">A<br /><span>UNIVERSITY</span></div>
+        <div className="uni-text">A<br/><span>University</span></div>
       </div>
     </section>
   );
@@ -105,6 +105,10 @@ function AppCard({ app }) {
   const notificationCount = getNotificationCount(app);
 
   return (
+
+
+    <>
+    
     <div className={getAppCardClass(app)}>
       {notificationCount > 0 && <span className="badge">{notificationCount}</span>}
       <div className="icon-box">
@@ -112,11 +116,14 @@ function AppCard({ app }) {
       </div>
       <div className="app-title">{app.title}</div>
     </div>
+    
+    </>
+    
   );
 }
 
 export default function App() {
-  const visibleApps = apps.slice(0, 10);
+  const visibleApps = apps.slice(0, 14);
 
   return (
     <div className="shell">
