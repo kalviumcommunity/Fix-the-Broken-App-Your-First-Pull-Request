@@ -9,19 +9,19 @@ const student = {
 };
 
 const apps = [
-  { id: "livebooks", title: "Livebooks", icon: "video", notifications: 0 },
-  { id: "dojo", title: "Dojo", icon: "dojo", notifications: 0 },
-  { id: "mail", title: "Mail", icon: "mail", notifications: 0 },
-  { id: "chat", title: "Chat", icon: "megaphone", notifications: 0 },
-  { id: "calendar", title: "Calendar", icon: "calendar", notifications: 0 },
-  { id: "support", title: "Kalvium Support", icon: "support", notifications: 0 },
-  { id: "markers", title: "Markers", icon: "book", notifications: 0 },
-  { id: "internships", title: "My Internships", icon: "id", notifications: 0 },
-  { id: "drives", title: "Placement Drives", icon: "briefcase", notifications: 3 },
-  { id: "showcase", title: "Showcase", icon: "showcase", notifications: 0 },
-  { id: "attendance", title: "Attendance Hub", icon: "calculator", notifications: 0 },
-  { id: "attempts", title: "Attempts Corner", icon: "chart", notifications: 0 },
-  { id: "files", title: "Files", icon: "folder", notifications: 0 }
+  { title: "Livebooks", icon: "video", notifications: 0 },
+  { title: "Dojo", icon: "dojo", notifications: 0 },
+  { title: "Mail", icon: "mail", notifications: 0 },
+  { title: "Chat", icon: "megaphone", notifications: 0 },
+  { title: "Calendar", icon: "calendar", notifications: 0 },
+  { title: "Kalvium Support", icon: "support", notifications: 0 },
+  { title: "Markers", icon: "book", notifications: 0 },
+  { title: "My Internships", icon: "id", notifications: 0 },
+  { title: "Placement Drives", icon: "briefcase", notifications: 3 },
+  { title: "Showcase", icon: "showcase", notifications: 0 },
+  { title: "Attendance Hub", icon: "calculator", notifications: 0 },
+  { title: "Attempts Corner", icon: "chart", notifications: 0 },
+  { title: "Files", icon: "folder", notifications: 0 }
 ];
 
 function getStudentDisplayName(profile) {
@@ -130,7 +130,7 @@ export default function App() {
           <h2>My Kalvium Apps</h2>
           <div className="apps-grid">
             {visibleApps.map((app) => (
-              <AppCard key={app.id} app={app} />
+              <AppCard key={app.title} app={app} />
             ))}
           </div>
         </aside>
