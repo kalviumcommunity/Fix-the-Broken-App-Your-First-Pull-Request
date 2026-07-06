@@ -86,7 +86,7 @@ Open one Pull Request. In the PR description, include:
 You are done when the dashboard matches the expected version from the lesson and your PR clearly explains the fix.
 
 
-## Dashboard Comparison Notes
+## Dashboard Comparison - Notes
 
 ### 1. Profile Area
 - The greeting displays "Hi Student" instead of the student's actual name.
