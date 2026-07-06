@@ -84,3 +84,26 @@ Open one Pull Request. In the PR description, include:
 ## Completion Check
 
 You are done when the dashboard matches the expected version from the lesson and your PR clearly explains the fix.
+
+
+## Dashboard Comparison Notes
+
+### 1. Profile Area
+- The greeting displays "Hi Student" instead of the student's actual name.
+- Expected: "Hi Ananya Rao".
+
+### 2. App Cards
+- Most app cards have a red dashed border.
+- The cards should have rounded corners with the normal white card styling.
+
+### 3. Notification Badges
+- The Placement Drives card should display a notification badge with the count.
+- The badge is currently missing.
+
+### 4. Dashboard Apps
+- Only 10 app cards are visible.
+- The dashboard data contains 13 apps, so some apps are not displayed.
+
+### 5. Overall Layout
+- The dashboard appears incomplete because not all apps are rendered.
+- The right-side apps section should display the complete list of dashboard applications.
