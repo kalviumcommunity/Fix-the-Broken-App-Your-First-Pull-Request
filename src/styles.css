@@ -328,8 +328,8 @@ body {
 
 .badge {
   position: absolute;
-  right: -11px;
-  top: -12px;
+  right: 0px;
+  top: 0px;
   width: 32px;
   height: 32px;
   border-radius: 50%;
