@@ -83,4 +83,4 @@ Open one Pull Request. In the PR description, include:
 
 ## Completion Check
 
-You are done when the dashboard matches the expected version from the lesson and your PR clearly explains the fix.
+You are done when the dashboard matches the expected version from the lesson and your PR clearly explains the fix.....
