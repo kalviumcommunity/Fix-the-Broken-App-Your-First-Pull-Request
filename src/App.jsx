@@ -1,3 +1,6 @@
+import React from "react";
+import "./styles.css";
+
 const student = {
   name: "Ananya Rao",
   squad: "Squad 69",
@@ -5,36 +8,24 @@ const student = {
   program: "B.Tech in Computer Science and Engineering",
   specialization: "Software Product Engineering",
   university: "A University",
-  initials: "AR"
+  initials: "AR",
 };
 
 const apps = [
-  { title: "Livebooks", icon: "video", notifications: 0 },
-  { title: "Dojo", icon: "dojo", notifications: 0 },
-  { title: "Mail", icon: "mail", notifications: 0 },
-  { title: "Chat", icon: "megaphone", notifications: 0 },
-  { title: "Calendar", icon: "calendar", notifications: 0 },
-  { title: "Kalvium Support", icon: "support", notifications: 0 },
-  { title: "Markers", icon: "book", notifications: 0 },
-  { title: "My Internships", icon: "id", notifications: 0 },
-  { title: "Placement Drives", icon: "briefcase", notifications: 3 },
-  { title: "Showcase", icon: "showcase", notifications: 0 },
-  { title: "Attendance Hub", icon: "calculator", notifications: 0 },
-  { title: "Attempts Corner", icon: "chart", notifications: 0 },
-  { title: "Files", icon: "folder", notifications: 0 }
+  { title: "Livebooks", icon: "▶", notifications: 0 },
+  { title: "Dojo", icon: "T", notifications: 0 },
+  { title: "Mail", icon: "📁", notifications: 0 },
+  { title: "Chat", icon: "✉", notifications: 0 },
+  { title: "Calendar", icon: "📅", notifications: 0 },
+  { title: "Kalvium Support", icon: "⭕", notifications: 0 },
+  { title: "Markers", icon: "■", notifications: 0 },
+  { title: "My Internships", icon: "◻", notifications: 0 },
+  { title: "Placement Drives", icon: "📦", notifications: 3 },
+  { title: "Showcase", icon: "🟧", notifications: 0 },
+  { title: "Attendance Hub", icon: "☰", notifications: 0 },
+  { title: "Attempts Corner", icon: "🟪", notifications: 0 },
+  { title: "Files", icon: "🟨", notifications: 0 },
 ];
-
-function getStudentDisplayName(profile) {
-  return profile.fullName?.trim() || "Student";
-}
-
-function getAppCardClass(app) {
-  return app.notifications === 0 ? "app-crad" : "app-card";
-}
-
-function getNotificationCount(app) {
-  return Number(app.notificationCount || 0);
-}
 
 function Sidebar() {
   return (
@@ -46,31 +37,28 @@ function Sidebar() {
 }
 
 function ProfileCard() {
-  const displayName = getStudentDisplayName(student);
-
   return (
     <section className="profile-card">
-      <div className="profile-copy">
-        <h1>Hi {displayName}</h1>
-        <div className="meta-row">
-          <span className="mini-icon user-icon"></span>
-          <span>{student.squad}</span>
-          <span className="dot-spacer">-</span>
-          <span className="mini-icon cap-icon"></span>
-          <span>{student.classYear}</span>
-        </div>
-        <div className="profile-line">
-          <span className="mini-icon code-icon"></span>
-          <span>{student.program}<br />({student.specialization})</span>
-        </div>
-        <div className="profile-line">
-          <span className="mini-icon building-icon"></span>
-          <span>{student.university}</span>
-        </div>
+      <div>
+        <h2>Hi {student.name}</h2>
+
+        <p>
+          ○ {student.squad} &nbsp;&nbsp;&nbsp; ○ {student.classYear}
+        </p>
+
+        <p>
+          □ {student.program}
+          <br />
+          ({student.specialization})
+        </p>
+
+        <p>△ {student.university}</p>
       </div>
+
       <div className="university-card">
         <div className="seal"></div>
-        <div className="uni-text">A<br /><span>UNIVERSITY</span></div>
+        <strong>A</strong>
+        <small>UNIVERSITY</small>
       </div>
     </section>
   );
@@ -80,56 +68,48 @@ function DayPanel() {
   return (
     <section className="day-section">
       <div className="section-title-row">
-        <h2>My Day</h2>
-        <a href="#">View Schedule <span>&gt;</span></a>
+        <h3>My Day</h3>
+        <a href="/">View Schedule &gt;</a>
       </div>
+
       <div className="empty-day">
-        <div className="coffee-cup">
-          <div className="steam s1"></div>
-          <div className="steam s2"></div>
-          <div className="cup-lid"></div>
-          <div className="cup-body"></div>
-          <div className="cup-sleeve"></div>
-        </div>
+        <div className="coffee">☕</div>
         <p>Looks like nothing is planned</p>
       </div>
     </section>
   );
 }
 
-function AppIcon({ type }) {
-  return <span className={`app-icon icon-${type}`}></span>;
-}
-
 function AppCard({ app }) {
-  const notificationCount = getNotificationCount(app);
-
   return (
-    <div className={getAppCardClass(app)}>
-      {notificationCount > 0 && <span className="badge">{notificationCount}</span>}
-      <div className="icon-box">
-        <AppIcon type={app.icon} />
-      </div>
+    <div className="app-card">
+      {app.notifications > 0 && (
+        <span className="badge">{app.notifications}</span>
+      )}
+
+      <div className="icon-box">{app.icon}</div>
+
       <div className="app-title">{app.title}</div>
     </div>
   );
 }
 
 export default function App() {
-  const visibleApps = apps.slice(0, 10);
-
   return (
     <div className="shell">
       <Sidebar />
+
       <main className="content">
         <div className="main-column">
           <ProfileCard />
           <DayPanel />
         </div>
+
         <aside className="apps-column">
-          <h2>My Kalvium Apps</h2>
+          <h3>My Kalvium Apps</h3>
+
           <div className="apps-grid">
-            {visibleApps.map((app) => (
+            {apps.map((app) => (
               <AppCard key={app.title} app={app} />
             ))}
           </div>
