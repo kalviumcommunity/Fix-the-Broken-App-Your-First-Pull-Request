@@ -201,6 +201,16 @@ body {
   width: 936px;
 }
 
+.app-card {
+  width: 160px;
+  height: 174px;
+  border: 1px solid #dfe4ea;
+  border-radius: 18px;
+  position: relative;
+  background: #ffffff;
+  overflow: visible;
+}
+
 .section-title-row {
   display: flex;
   justify-content: space-between;
@@ -248,8 +258,15 @@ body {
   transform: rotate(25deg);
 }
 
-.s1 { left: 17px; }
-.s2 { right: 17px; height: 20px; top: 10px; }
+.s1 {
+  left: 17px;
+}
+
+.s2 {
+  right: 17px;
+  height: 20px;
+  top: 10px;
+}
 
 .cup-lid {
   position: absolute;
@@ -352,6 +369,7 @@ body {
   border: 2px solid #555;
   background: linear-gradient(#9a8cab 0 13px, #fff 13px);
 }
+
 .icon-video::after {
   content: "";
   position: absolute;
@@ -372,6 +390,7 @@ body {
   background: #c94141;
   clip-path: polygon(40% 0, 60% 0, 60% 100%, 40% 100%);
 }
+
 .icon-dojo::after {
   content: "";
   position: absolute;
@@ -394,6 +413,7 @@ body {
   border: 2px solid #333;
   border-radius: 4px;
 }
+
 .icon-mail::after {
   content: "";
   position: absolute;
@@ -440,6 +460,7 @@ body {
   border: 2px solid #333;
   background: linear-gradient(#fff 0 18px, #f8fafc 18px);
 }
+
 .icon-id::before {
   content: "";
   position: absolute;
@@ -462,6 +483,7 @@ body {
   border-radius: 4px;
   background: #e5b089;
 }
+
 .icon-briefcase::after {
   content: "";
   position: absolute;
