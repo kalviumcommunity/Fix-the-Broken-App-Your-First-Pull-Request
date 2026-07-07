@@ -309,7 +309,7 @@ body {
   border-radius: 18px;
   position: relative;
   background: #ffffff;
-  overflow: hidden;
+  overflow: visible;
 }
 
 .icon-box {
@@ -329,7 +329,7 @@ body {
 .badge {
   position: absolute;
   right: -11px;
-  top: -12px;
+  top: -15px;
   width: 32px;
   height: 32px;
   border-radius: 50%;
