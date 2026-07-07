@@ -293,7 +293,7 @@ body {
   border-radius: 0;
   position: relative;
   background: #fff5f5;
-  overflow: hidden;
+  overflow: visible;
 }
 
 .app-crad .app-title {
@@ -309,7 +309,7 @@ body {
   border-radius: 18px;
   position: relative;
   background: #ffffff;
-  overflow: hidden;
+  overflow: visible;
 }
 
 .icon-box {
