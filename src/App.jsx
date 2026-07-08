@@ -25,15 +25,15 @@ const apps = [
 ];
 
 function getStudentDisplayName(profile) {
-  return profile.fullName?.trim() || "Student";
+  return profile.name?.trim() || "Student";
 }
 
 function getAppCardClass(app) {
-  return app.notifications === 0 ? "app-crad" : "app-card";
+  return "app-card";
 }
 
 function getNotificationCount(app) {
-  return Number(app.notificationCount || 0);
+  return Number(app.notifications || 0);
 }
 
 function Sidebar() {
@@ -61,16 +61,25 @@ function ProfileCard() {
         </div>
         <div className="profile-line">
           <span className="mini-icon code-icon"></span>
-          <span>{student.program}<br />({student.specialization})</span>
+          <span>
+            {student.program}
+            <br />
+            ({student.specialization})
+          </span>
         </div>
         <div className="profile-line">
           <span className="mini-icon building-icon"></span>
           <span>{student.university}</span>
         </div>
       </div>
+
       <div className="university-card">
         <div className="seal"></div>
-        <div className="uni-text">A<br /><span>UNIVERSITY</span></div>
+        <div className="uni-text">
+          A
+          <br />
+          <span>UNIVERSITY</span>
+        </div>
       </div>
     </section>
   );
@@ -81,8 +90,11 @@ function DayPanel() {
     <section className="day-section">
       <div className="section-title-row">
         <h2>My Day</h2>
-        <a href="#">View Schedule <span>&gt;</span></a>
+        <a href="#">
+          View Schedule <span>&gt;</span>
+        </a>
       </div>
+
       <div className="empty-day">
         <div className="coffee-cup">
           <div className="steam s1"></div>
@@ -91,6 +103,7 @@ function DayPanel() {
           <div className="cup-body"></div>
           <div className="cup-sleeve"></div>
         </div>
+
         <p>Looks like nothing is planned</p>
       </div>
     </section>
@@ -106,28 +119,35 @@ function AppCard({ app }) {
 
   return (
     <div className={getAppCardClass(app)}>
-      {notificationCount > 0 && <span className="badge">{notificationCount}</span>}
+      {notificationCount > 0 && (
+        <span className="badge">{notificationCount}</span>
+      )}
+
       <div className="icon-box">
         <AppIcon type={app.icon} />
       </div>
+
       <div className="app-title">{app.title}</div>
     </div>
   );
 }
 
 export default function App() {
-  const visibleApps = apps.slice(0, 10);
+  const visibleApps = apps;
 
   return (
     <div className="shell">
       <Sidebar />
+
       <main className="content">
         <div className="main-column">
           <ProfileCard />
           <DayPanel />
         </div>
+
         <aside className="apps-column">
           <h2>My Kalvium Apps</h2>
+
           <div className="apps-grid">
             {visibleApps.map((app) => (
               <AppCard key={app.title} app={app} />
