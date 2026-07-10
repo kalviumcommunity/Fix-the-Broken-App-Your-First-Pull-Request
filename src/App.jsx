@@ -35,7 +35,6 @@ function getAppCardClass(app) {
 function getNotificationCount(app) {
   return Number(app.notifications || 0);
 }
-
 function Sidebar() {
   return (
     <aside className="sidebar">
