@@ -10,6 +10,8 @@ Run the app, inspect the dashboard, and fix the visible problems so it matches t
 
 Work like a careful teammate:
 
+
+
 - observe the UI before changing code
 - find the smallest code change that explains each issue
 - avoid redesigning the app

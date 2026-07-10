@@ -152,7 +152,7 @@ export default function App() {
         </div>
 
         <aside className="apps-column">
-          <h2>My Kalvium Apps</h2>
+          <h2>My Kalvium App</h2>
 
           <div className="apps-grid">
             {visibleApps.map((app) => (
