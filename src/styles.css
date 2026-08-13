@@ -10,8 +10,8 @@
 
 body {
   margin: 0;
-  min-width: 1200px;
   background: #ffffff;
+  overflow-x: hidden;
 }
 
 .shell {
@@ -53,30 +53,30 @@ body {
 .content {
   margin-left: 58px;
   display: grid;
-  grid-template-columns: 1180px 1fr;
+  grid-template-columns: 1fr 470px;
   min-height: 100vh;
-  width: calc(100vw - 58px);
+  width: calc(100% - 58px);
 }
 
 .main-column {
-  padding: 80px 0 0 140px;
+  padding: 40px 60px 40px 80px;
 }
 
 .apps-column {
-  padding: 84px 0 0 0;
+  padding: 40px 32px 40px 32px;
   border-left: 1px solid #e5e7eb;
 }
 
 .apps-column h2,
 .section-title-row h2 {
   margin: 0;
-  font-size: 21px;
+  font-size: 18px;
   line-height: 1.2;
 }
 
 .profile-card {
-  width: 936px;
-  height: 273px;
+  width: 100%;
+  height: 200px;
   border-radius: 9px;
   overflow: hidden;
   border-bottom: 2px solid #2689c9;
@@ -89,11 +89,11 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 38px 98px 34px 50px;
+  padding: 24px 60px 20px 40px;
 }
 
 .profile-copy h1 {
-  margin: 0 0 26px;
+  margin: 0 0 16px;
   color: #123e5a;
   font-size: 29px;
   font-weight: 800;
@@ -104,7 +104,7 @@ body {
   display: flex;
   align-items: center;
   gap: 11px;
-  margin-bottom: 18px;
+  margin-bottom: 10px;
   color: #3f4b55;
   font-size: 16px;
 }
@@ -164,8 +164,8 @@ body {
 }
 
 .university-card {
-  width: 162px;
-  height: 162px;
+  width: 130px;
+  height: 130px;
   border: 1px solid #9ca3af;
   border-radius: 4px;
   background: #ffffff;
@@ -197,15 +197,15 @@ body {
 }
 
 .day-section {
-  margin-top: 43px;
-  width: 936px;
+  margin-top: 24px;
+  width: 100%;
 }
 
 .section-title-row {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 23px;
+  margin-bottom: 16px;
 }
 
 .section-title-row a {
@@ -215,7 +215,7 @@ body {
 }
 
 .empty-day {
-  height: 565px;
+  height: 300px;
   border: 1px solid #dfe4ea;
   border-radius: 14px;
   display: flex;
@@ -282,13 +282,14 @@ body {
 .apps-grid {
   margin-top: 24px;
   display: grid;
-  grid-template-columns: repeat(3, 160px);
-  gap: 20px 20px;
+  grid-template-columns: repeat(3, 130px);
+  gap: 16px 16px;
+  justify-content: center;
 }
 
 .app-crad {
-  width: 160px;
-  height: 174px;
+  width: 130px;
+  height: 140px;
   border: 2px dashed #ef4444;
   border-radius: 0;
   position: relative;
@@ -303,8 +304,8 @@ body {
 }
 
 .app-card {
-  width: 160px;
-  height: 174px;
+  width: 130px;
+  height: 140px;
   border: 1px solid #dfe4ea;
   border-radius: 18px;
   position: relative;
@@ -313,37 +314,38 @@ body {
 }
 
 .icon-box {
-  height: 126px;
+  height: 100px;
   display: grid;
   place-items: center;
 }
 
 .app-title {
   border-top: 1px solid #e5e7eb;
-  height: 48px;
+  height: 40px;
   display: grid;
   place-items: center;
-  font-size: 18px;
+  font-size: 14px;
 }
 
 .badge {
   position: absolute;
-  right: -11px;
-  top: -12px;
-  width: 32px;
-  height: 32px;
+  right: -8px;
+  top: -8px;
+  width: 26px;
+  height: 26px;
   border-radius: 50%;
   background: #9b6a5d;
   color: #ffffff;
   display: grid;
   place-items: center;
   font-weight: 800;
+  font-size: 12px;
   z-index: 2;
 }
 
 .app-icon {
-  width: 58px;
-  height: 58px;
+  width: 48px;
+  height: 48px;
   position: relative;
   display: inline-block;
 }
