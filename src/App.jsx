@@ -1,7 +1,7 @@
 const student = {
   name: "Ananya Rao",
   squad: "Squad 69",
-  classYear: "Class of 2028",
+  classYear: "Class of 2029",
   program: "B.Tech in Computer Science and Engineering",
   specialization: "Software Product Engineering",
   university: "A University",
