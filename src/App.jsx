@@ -25,7 +25,7 @@ const apps = [
 ];
 
 function getStudentDisplayName(profile) {
-  return profile.fullName?.trim() || "Student";
+  return student.name?.trim() || "Student";
 }
 
 function getAppCardClass(app) {
@@ -33,7 +33,7 @@ function getAppCardClass(app) {
 }
 
 function getNotificationCount(app) {
-  return Number(app.notificationCount || 0);
+  return Number(app.notifications || 0);
 }
 
 function Sidebar() {
