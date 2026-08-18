@@ -4,9 +4,68 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Broken Kalvium Dashboard</title>
+    <link rel="stylesheet" href="./src/styles.css" />
   </head>
   <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
+    <div class="dashboard-shell">
+      <aside class="left-rail">
+        <div class="brand-box">K</div>
+        <div class="initials">AR</div>
+      </aside>
+
+      <main class="page-content">
+        <section class="main-panel">
+          <div class="profile-card">
+            <div class="profile-copy">
+              <h1>Hi Aryan</h1>
+              <p>Squad 69 <span class="meta-dot"></span> Class of 2028</p>
+              <p>B.Tech in Computer Science and Engineering</p>
+              <p>(Software Product Engineering)</p>
+              <p>A University</p>
+            </div>
+            <div class="college-badge">
+              <div class="badge-mark"></div>
+              <div class="badge-text">A UNIVERSITY</div>
+            </div>
+          </div>
+
+          <section class="day-section">
+            <div class="section-head">
+              <h2>My Day</h2>
+              <a href="#">View Schedule ></a>
+            </div>
+            <div class="day-card day-empty">
+              <div class="coffee-wrap">
+                <div class="steam steam-left"></div>
+                <div class="steam steam-right"></div>
+                <div class="coffee-top"></div>
+                <div class="coffee-cup"></div>
+                <div class="coffee-band"></div>
+              </div>
+              <p class="empty-copy">Looks like nothing is planned</p>
+            </div>
+          </section>
+        </section>
+
+        <aside class="apps-panel">
+          <h2>My Kalvium Apps</h2>
+          <div class="apps-grid">
+            <div class="app-card"><span class="app-icon i-livebooks"></span><span class="app-label">Livebooks</span></div>
+            <div class="app-card"><span class="app-icon i-dojo"></span><span class="app-label">Dojo</span></div>
+            <div class="app-card"><span class="app-icon i-mail"></span><span class="app-label">Mail</span></div>
+            <div class="app-card"><span class="app-icon i-chat"></span><span class="app-label">Chat</span></div>
+            <div class="app-card"><span class="app-icon i-calendar"></span><span class="app-label">Calendar</span></div>
+            <div class="app-card"><span class="app-icon i-support"></span><span class="app-label">Kalvium Support</span></div>
+            <div class="app-card"><span class="app-icon i-markers"></span><span class="app-label">Markers</span></div>
+            <div class="app-card"><span class="app-icon i-internships"></span><span class="app-label">My Internships</span></div>
+            <div class="app-card has-badge"><span class="app-badge">3</span><span class="app-icon i-placement"></span><span class="app-label">Placement Drives</span></div>
+            <div class="app-card"><span class="app-icon i-showcase"></span><span class="app-label">Showcase</span></div>
+            <div class="app-card"><span class="app-icon i-attendance"></span><span class="app-label">Attendance Hub</span></div>
+            <div class="app-card"><span class="app-icon i-attempts"></span><span class="app-label">Attempts Corner</span></div>
+            <div class="app-card"><span class="app-icon i-files"></span><span class="app-label">Files</span></div>
+          </div>
+        </aside>
+      </main>
+    </div>
   </body>
 </html>
