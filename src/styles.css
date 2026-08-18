@@ -289,17 +289,20 @@ body {
 .app-crad {
   width: 160px;
   height: 174px;
-  border: 2px dashed #ef4444;
-  border-radius: 0;
+  border: 1px solid #dfe4ea;
+  border-radius: 18px;
   position: relative;
-  background: #fff5f5;
+  background: #ffffff;
   overflow: hidden;
 }
 
 .app-crad .app-title {
-  color: #b91c1c;
-  background: #fee2e2;
-  border-top: 2px dashed #ef4444;
+  border-top: 1px solid #e5e7eb;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  font-size: 18px;
+
 }
 
 .app-card {
