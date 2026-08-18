@@ -25,7 +25,7 @@ const apps = [
 ];
 
 function getStudentDisplayName(profile) {
-  return profile.fullName?.trim() || "Student";
+  return profile.fullName?.trim() || "Ananya Rao";
 }
 
 function getAppCardClass(app) {
